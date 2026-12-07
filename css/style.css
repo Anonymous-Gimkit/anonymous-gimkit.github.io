@@ -61,9 +61,3 @@ img {
     width: 100%;
     height: auto;
 }
-
-.404 {
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-}
