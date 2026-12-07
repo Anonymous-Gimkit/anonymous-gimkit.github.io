@@ -29,26 +29,29 @@
          </button>
        </form>
     </center>
-       <script>
-  function(e) {
- document
+    <script>
+  document
     .getElementById('brf')
     .addEventListener('submit', function (e) {
       e.preventDefault();
+
       const db = document.getElementById('db').value.trim();
       const eb = document.getElementById('eb').value.trim();
       const title = document.getElementById('t').value.trim();
+
       const body =
         `**Describe the bug**\n${db}\n\n` +
-        `**Expected behavior**\n${eb}\n\n`+
-        `**Additional context**\n*Submitted from: [online bug report form](https://anonymous-gimkit.github.io/bug-reporting/)*`;
+        `**Expected behavior**\n${eb}\n\n` +
+        `**Additional context**\n` +
+        `*Submitted from: [online bug report form](https://anonymous-gimkit.github.io/bug-reporting/)*`;
 
-      const url = 
+      const url =
         `https://github.com/Anonymous-Gimkit/anonymous-gimkit.github.io/issues/new` +
         `?title=${encodeURIComponent(title)}` +
-        `&body=${encodeURIComponent(body)}` +
-        window.open(url, '_blank', 'noopener,noreferrer');
+        `&body=${encodeURIComponent(body)}`;
+
+      window.open(url, '_blank', 'noopener,noreferrer');
     });
-       </script>
+    </script>
   </body>
 </html>
