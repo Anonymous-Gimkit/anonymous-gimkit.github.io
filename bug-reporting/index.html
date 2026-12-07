@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="nosnippet, nofollow, noarchive">
+    <title>404-Not Found</title>
+    <link rel="stylesheet" href="css/style.css">  
+  </head>
+  <body>
+    <h2>Submit a Report</h2>
+      <p>Submitting a report will open a new GitHub issue with your reports pre-filled. You'll need a <a href="https://github.com/signup" target="_blank">GitHub account</a> to complete the submission. Check the <a href="#tracker">tracker</a> first to avoid duplicates.
+       </p>
+       <form id="bug-report-form" novalidate>
+         <h2>Description:</h2>
+         <label for="db">
+           <input type="text" id="db" placeholder="A clear and concise description of what the bug is." required>
+         </label>
+         <h2>Expected Behavior:</h2>
+         <label for="eb">
+           <textarea id="eb" placeholder="A clear and concise description of what you expected to happen." required></textarea>
+         </label>
+         <button type="submit" class="submit">
+          Submit on Github
+         </button>
+       </form>
+       <script>
+  function(e) {
+  e.preventDefault();
+
+  const release = document.getElementById('db').value.trim();
+  const type = document.getElementById('eb').value.trim();
+
+  let body = `**Describe the bug** ${db}\n**Expected behavior** ${eb}\n`;
+
+  const url = `https://github.com/Anonymous-Gimkit/anonymous-gimkit.github.io/issues/new` +
+    `&body=${encodeURIComponent(body)}`
+  window.open(url, '_blank', 'noopener,noreferrer');
+}
+       </script>
+  </body>
+</html>
