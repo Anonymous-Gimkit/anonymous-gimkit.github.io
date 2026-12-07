@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/style.css">  
   </head>
   <body>
+   <center>
     <h2>Submit a Report</h2>
       <p>Submitting a report will open a new GitHub issue with your reports pre-filled. You'll need a <a href="https://github.com/signup" target="_blank">GitHub account</a> to complete the submission. Check the <a href="#tracker">tracker</a> first to avoid duplicates.
        </p>
@@ -27,6 +28,7 @@
           Submit on Github
          </button>
        </form>
+    </center>
        <script>
   function(e) {
  document
@@ -39,7 +41,7 @@
       const body =
         `**Describe the bug**\n${db}\n\n` +
         `**Expected behavior**\n${eb}\n\n`+
-        `*Submitted from: [online bug report form](https://anonymous-gimkit.github.io/bug-reporting/)`;
+        `**Additional context**\n*Submitted from: [online bug report form](https://anonymous-gimkit.github.io/bug-reporting/)*`;
 
       const url = 
         `https://github.com/Anonymous-Gimkit/anonymous-gimkit.github.io/issues/new` +
