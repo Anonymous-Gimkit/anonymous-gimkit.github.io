@@ -108,6 +108,7 @@ textarea {
     gutter-x: 1.5rem;
     gutter-y: 0;
     box-sizing: border-box;
+    width: 100%
 }
 
 label[required] {
