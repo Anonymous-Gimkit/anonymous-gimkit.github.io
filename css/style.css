@@ -79,7 +79,9 @@ form {
     gap: 20px;
 }
 
-input[type="text"], textarea {
+input[type="text"],
+label,
+textarea {
     display: block;
     font-weight: 600;
     color: #252525;
