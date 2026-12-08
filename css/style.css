@@ -93,7 +93,6 @@ label {
     background: #fafafa;
     transition: border-color 0.25s ease, box-shadow 0.25s ease;
     outline: none;
-    box-sizing: border-box;
     margin-left: 3px;
 }
 
