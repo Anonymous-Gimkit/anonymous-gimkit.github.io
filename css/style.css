@@ -141,7 +141,7 @@ select {
     padding-right: 42px;
 }
 
-.submit {
+button {
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -156,9 +156,10 @@ select {
     cursor: pointer;
     transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 4px 12px rgba(0, 0, 0, 0.12);
+    font-family: IdentityFont;
 }
 
-.submit:hover {
+button:hover {
     background-color: #000;
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
