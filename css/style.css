@@ -109,7 +109,7 @@ textarea {
     width: 100%
 }
 
-label[required] {
+input[required] {
     color: #a24c28;
 }
 
