@@ -87,6 +87,7 @@ label {
     width: 100%;
     padding: 12px 16px;
     border: 1px solid #ddd;
+    border-color: #000;
     border-radius: 8px;
     font-size: 14px;
     background: #fafafa;
@@ -95,6 +96,7 @@ label {
     box-sizing: border-box;
     margin-left: 3px;
 }
+
 input[type="text"],
 textarea {
     font-family: IdentityFont;
