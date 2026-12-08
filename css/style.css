@@ -79,9 +79,7 @@ form {
     gap: 20px;
 }
 
-input[type="text"],
-label,
-textarea {
+label {
     display: block;
     font-weight: 600;
     color: #252525;
@@ -96,6 +94,15 @@ textarea {
     outline: none;
     box-sizing: border-box;
     margin-left: 3px;
+}
+input[type="text"],
+textarea {
+    font-family: IdentityFont;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #222222;
+    bg: #fff;
 }
 
 label[required] {
