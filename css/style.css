@@ -130,7 +130,7 @@ textarea {
 input[type="text"] {
     box-shadow: none !important;
     line-height: inherit;
-{
+}
 
 select {
     cursor: pointer;
