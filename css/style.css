@@ -104,6 +104,8 @@ textarea {
     color: #222222;
     bg: #fff;
     height: 65px;
+    gutter-x: 1.5rem;
+    gutter-y: 0;
 }
 
 label[required] {
@@ -124,6 +126,7 @@ textarea {
 
 input[type="text"] {
     box-shadow: none !important;
+    line-height: inherit;
 {
 
 select {
