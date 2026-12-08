@@ -164,10 +164,3 @@ button:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
 }
-
-@media (max-width: 600px) {
-    form {
-        grid-template-columns: 1fr;
-        padding: 24px 18px;
-    }
-}
