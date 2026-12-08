@@ -101,7 +101,7 @@ textarea {
     font-family: IdentityFont;
     font-size: 1rem;
     font-weight: 400;
-    line-height: 1.5;
+    line-height: 1;
     color: #222222;
     bg: #fff;
     height: 65px;
@@ -123,7 +123,7 @@ label:focus {
 textarea {
     resize: vertical;
     min-height: 130px;
-    line-height: 1.65;
+    line-height: 4;
 }
 
 input[type="text"] {
