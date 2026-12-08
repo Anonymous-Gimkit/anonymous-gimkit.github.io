@@ -79,7 +79,7 @@ form {
     gap: 20px;
 }
 
-label {
+input[type="text"], textarea {
     display: block;
     font-weight: 600;
     color: #252525;
