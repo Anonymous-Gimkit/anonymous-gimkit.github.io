@@ -96,9 +96,13 @@ label {
     margin-left: 3px;
 }
 
-input[type="text"][type="password"],
+input,
 textarea {
     font-family: IdentityFont;
+}
+
+input[type="text"][type="password"],
+textarea {
     font-size: 1rem;
     font-weight: 400;
     line-height: 1;
@@ -132,9 +136,7 @@ input[type="text"] {
 
 select {
     cursor: pointer;
-    -webkit-appearance: none;
     appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23636363' stroke-width='2.5'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 16px center;
     padding-right: 42px;
