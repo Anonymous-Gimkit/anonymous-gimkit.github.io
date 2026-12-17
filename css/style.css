@@ -101,7 +101,7 @@ textarea {
     font-family: IdentityFont;
 }
 
-input[type="text"][type="password"][type="file"],
+input[type="text"][type="password"],
 textarea {
     font-size: 1rem;
     font-weight: 400;
